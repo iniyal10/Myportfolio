@@ -1,0 +1,1404 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Iniya Loganathan | Embedded Systems</title>
+
+
+<style>
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins','Segoe UI',sans-serif;
+}
+
+
+html{
+    scroll-behavior:smooth;
+}
+
+
+body{
+
+    background:#050816;
+    color:white;
+    overflow-x:hidden;
+
+}
+
+
+
+/* Background */
+
+body::before{
+
+content:"";
+
+position:fixed;
+
+width:450px;
+height:450px;
+
+background:#2563eb;
+
+filter:blur(180px);
+
+opacity:0.18;
+
+top:10%;
+left:10%;
+
+z-index:-1;
+
+}
+
+
+
+body::after{
+
+content:"";
+
+position:fixed;
+
+width:400px;
+height:400px;
+
+background:#9333ea;
+
+filter:blur(180px);
+
+opacity:0.15;
+
+bottom:10%;
+right:10%;
+
+z-index:-1;
+
+}
+
+
+
+
+/* Navigation */
+
+
+nav{
+
+position:fixed;
+
+top:0;
+
+width:100%;
+
+padding:22px 8%;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+background:rgba(5,8,22,0.85);
+
+backdrop-filter:blur(15px);
+
+z-index:100;
+
+}
+
+
+
+.logo{
+
+font-size:28px;
+
+font-weight:700;
+
+color:#60a5fa;
+
+}
+
+
+
+nav a{
+
+color:white;
+
+text-decoration:none;
+
+margin-left:25px;
+
+font-size:15px;
+
+transition:.3s;
+
+}
+
+
+
+nav a:hover{
+
+color:#60a5fa;
+
+}
+
+
+
+
+
+/* HERO */
+
+
+.hero{
+
+height:100vh;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+text-align:center;
+
+padding:100px 10%;
+
+}
+
+
+
+.name{
+
+display:flex;
+
+justify-content:center;
+
+gap:8px;
+
+font-size:65px;
+
+font-weight:800;
+
+letter-spacing:5px;
+
+color:white;
+
+}
+
+
+
+.name span{
+
+opacity:0;
+
+transform:translateX(-80px);
+
+animation:slide 0.6s forwards;
+
+}
+
+
+
+.name span:nth-child(1){animation-delay:.1s;}
+.name span:nth-child(2){animation-delay:.2s;}
+.name span:nth-child(3){animation-delay:.3s;}
+.name span:nth-child(4){animation-delay:.4s;}
+.name span:nth-child(5){animation-delay:.5s;}
+.name span:nth-child(6){animation-delay:.6s;}
+.name span:nth-child(7){animation-delay:.7s;}
+
+
+
+@keyframes slide{
+
+to{
+
+opacity:1;
+
+transform:translateX(0);
+
+}
+
+}
+
+
+
+
+.role{
+
+margin-top:25px;
+
+font-size:35px;
+
+color:#60a5fa;
+
+font-weight:600;
+
+}
+
+
+
+.hero p{
+
+margin-top:25px;
+
+font-size:18px;
+
+line-height:1.8;
+
+color:#cbd5e1;
+
+}
+
+
+
+.highlight{
+
+color:#60a5fa;
+
+font-weight:bold;
+
+}
+
+
+
+
+.btn{
+
+display:inline-block;
+
+margin-top:35px;
+
+padding:15px 40px;
+
+background:#2563eb;
+
+color:white;
+
+border-radius:30px;
+
+text-decoration:none;
+
+font-weight:bold;
+
+transition:.3s;
+
+}
+
+
+
+.btn:hover{
+
+transform:scale(1.08);
+
+box-shadow:0 0 30px #2563eb;
+
+}
+
+
+
+
+
+/* Sections */
+
+
+section{
+
+padding:90px 10%;
+
+}
+
+
+
+.title{
+
+text-align:center;
+
+font-size:42px;
+
+margin-bottom:40px;
+
+color:#60a5fa;
+
+}
+
+
+
+
+/* Cards */
+
+
+.cards{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+gap:25px;
+
+}
+
+
+
+.card{
+
+background:rgba(255,255,255,0.05);
+
+border:1px solid rgba(96,165,250,0.3);
+
+padding:30px;
+
+border-radius:20px;
+
+transition:.4s;
+
+}
+
+
+
+.card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 0 30px rgba(96,165,250,.3);
+
+}
+
+
+
+.card h2{
+
+color:#60a5fa;
+
+margin-bottom:15px;
+
+}
+
+
+
+.card p{
+
+color:#cbd5e1;
+
+line-height:1.7;
+
+}
+
+
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+
+<nav>
+
+<div class="logo">
+INIYA
+</div>
+
+
+<div>
+
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#education">Education</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+
+</div>
+
+
+</nav>
+
+
+
+
+<section class="hero" id="home">
+
+
+<div>
+
+
+<div class="name">
+
+<span>I</span>
+<span>N</span>
+<span>I</span>
+<span>Y</span>
+<span>A</span>
+<span></span>
+<span>L</span>
+
+</div>
+
+
+<h2 class="role">
+
+Embedded Systems Enthusiast
+
+</h2>
+
+
+
+<p>
+
+B.E Electronics and Communication Engineering Student<br>
+
+Kongu Engineering College
+
+<br><br>
+
+<span class="highlight">
+CGPA : 8.87
+</span>
+
+<br><br>
+
+Building smart solutions using
+Embedded Systems, IoT and Microcontrollers.
+
+</p>
+
+
+
+<a href="#projects" class="btn">
+
+Explore Projects
+
+</a>
+
+
+</div>
+
+
+</section>
+
+
+
+<!-- ABOUT SECTION -->
+
+
+<section id="about">
+
+
+<h1 class="title">
+About Me
+</h1>
+
+
+<div class="card">
+
+
+<p>
+
+I am <b>Iniya Loganathan</b>, an Electronics and Communication Engineering
+student with a strong interest in Embedded Systems and IoT development.
+
+</p>
+
+
+<br>
+
+
+<p>
+
+I work on microcontrollers, sensors and hardware-based solutions
+to develop practical real-world applications.
+
+</p>
+
+
+<br>
+
+
+<p>
+
+My goal is to improve my skills in embedded design,
+system integration and innovative electronics solutions.
+
+</p>
+
+
+</div>
+
+
+</section>
+<!-- EDUCATION -->
+
+<section id="education">
+
+
+<h1 class="title">
+Education
+</h1>
+
+
+<div class="cards">
+
+
+<div class="card">
+
+<h2>
+🎓 B.E Electronics and Communication Engineering
+</h2>
+
+
+<p>
+
+Kongu Engineering College
+
+</p>
+
+
+<p>
+
+2023 - 2027
+
+</p>
+
+
+<p>
+
+CGPA : <b style="color:#60a5fa;">8.87</b>
+
+</p>
+
+
+</div>
+
+
+
+<div class="card">
+
+<h2>
+📚 Core Interest
+</h2>
+
+
+<p>
+
+Embedded Systems<br>
+Microcontrollers<br>
+IoT Applications<br>
+Digital Electronics
+
+</p>
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<!-- SKILLS -->
+
+
+<section id="skills">
+
+
+<h1 class="title">
+
+Technical Skills
+
+</h1>
+
+
+
+<div class="cards">
+
+
+<div class="card">
+
+<h2>
+Embedded Systems
+</h2>
+
+<p>
+
+Microcontrollers, sensor interfacing,
+hardware programming and embedded applications.
+
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h2>
+ESP32 & IoT
+</h2>
+
+<p>
+
+ESP32 based projects, Wi-Fi communication,
+IoT monitoring systems and cloud integration.
+
+</p>
+
+</div>
+
+
+
+
+
+<div class="card">
+
+<h2>
+Electronics
+</h2>
+
+<p>
+
+Digital Electronics, Sensors,
+Circuit Analysis and Hardware Design.
+
+</p>
+
+</div>
+
+
+
+
+
+<div class="card">
+
+<h2>
+Programming
+</h2>
+
+<p>
+
+Python, C Programming basics,
+HTML and CSS.
+
+</p>
+
+</div>
+
+
+
+
+
+<div class="card">
+
+<h2>
+VLSI & Digital Design
+</h2>
+
+<p>
+
+Verilog, Digital Logic Design
+and HDL concepts.
+
+</p>
+
+</div>
+
+
+
+
+
+<div class="card">
+
+<h2>
+Tools
+</h2>
+
+<p>
+
+Arduino IDE, MATLAB,
+Simulation Tools and Development Boards.
+
+</p>
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- PROJECTS -->
+
+
+<section id="projects">
+
+
+<h1 class="title">
+
+Featured Projects
+
+</h1>
+
+
+
+<div class="cards">
+
+
+
+<div class="card">
+
+
+<h2>
+Smart Street Light Monitoring System
+</h2>
+
+
+<p>
+
+ESP32 based IoT system for street light
+monitoring and fault detection using sensors.
+
+</p>
+
+
+<p style="color:#60a5fa;">
+
+ESP32 | Blynk | Sensors
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+<div class="card">
+
+
+<h2>
+Air Quality Monitoring System
+</h2>
+
+
+<p>
+
+IoT based environmental monitoring system
+to measure air quality parameters using sensors.
+
+</p>
+
+
+<p style="color:#60a5fa;">
+
+ESP32 | ThingSpeak | IoT
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+<div class="card">
+
+
+<h2>
+Quantum Median Filter Design
+</h2>
+
+
+<p>
+
+Hybrid quantum-classical approach for
+image noise removal using median filtering.
+
+</p>
+
+
+<p style="color:#60a5fa;">
+
+Qiskit | Image Processing
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="card">
+
+
+<h2>
+Driver Anti Sleep Alarm System
+</h2>
+
+
+<p>
+
+Safety system to detect driver drowsiness
+and provide alert notification.
+
+</p>
+
+
+<p style="color:#60a5fa;">
+
+Python | OpenCV
+
+</p>
+
+
+</div>
+
+
+
+
+</div>
+
+
+</section>
+<!-- ACHIEVEMENTS -->
+
+<section id="achievements">
+
+
+<h1 class="title">
+Achievements & Activities
+</h1>
+
+
+<div class="cards">
+
+
+<div class="card">
+
+<h2>
+🏆 Academic Excellence
+</h2>
+
+<p>
+
+Maintaining strong academic performance with
+continuous learning and improvement in Electronics
+and Communication Engineering.
+
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h2>
+👩‍💼 IETE Student Forum
+</h2>
+
+<p>
+
+Joint Secretary of IETE Student Forum.
+Involved in technical activities, event coordination
+and student engagement.
+
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h2>
+🎯 Class Representative
+</h2>
+
+<p>
+
+Acting as a communication bridge between
+students and faculty for smooth academic coordination.
+
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h2>
+🤝 NSS Volunteer
+</h2>
+
+<p>
+
+Participated in social service activities and
+community development programs.
+
+</p>
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- CERTIFICATIONS -->
+
+
+<section>
+
+
+<h1 class="title">
+Learning & Certifications
+</h1>
+
+
+
+<div class="cards">
+
+
+
+<div class="card">
+
+<h2>
+Embedded Systems
+</h2>
+
+<p>
+
+Learning microcontrollers, hardware interfacing
+and embedded application development.
+
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h2>
+IoT Technologies
+</h2>
+
+<p>
+
+Exploring ESP32 based IoT solutions,
+sensor networks and cloud monitoring.
+
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h2>
+Electronics & VLSI
+</h2>
+
+<p>
+
+Developing knowledge in digital circuits,
+HDL and semiconductor concepts.
+
+</p>
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- CONTACT -->
+
+
+<section id="contact">
+
+
+<h1 class="title">
+Contact
+</h1>
+
+
+
+<div class="cards">
+
+
+
+<div class="card">
+
+<h2>
+📧 Email
+</h2>
+
+<p>
+
+iniyaloganatan18@gmail.com
+
+</p>
+
+</div>
+
+
+
+
+
+<div class="card">
+
+<h2>
+📱 Phone
+</h2>
+
+<p>
+
++91 9486893270
+
+</p>
+
+</div>
+
+
+
+
+
+<div class="card">
+
+<h2>
+💻 GitHub
+</h2>
+
+<p>
+
+github.com/iniyal10
+
+</p>
+
+</div>
+
+
+
+
+
+<div class="card">
+
+<h2>
+🔗 LinkedIn
+</h2>
+
+<p>
+
+Add your LinkedIn profile link
+
+</p>
+
+</div>
+
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- FOOTER -->
+
+
+<footer>
+
+
+<p>
+
+© 2026 Iniya Loganathan | Embedded Systems Portfolio
+
+</p>
+
+
+</footer>
+
+
+
+
+
+<style>
+
+
+footer{
+
+text-align:center;
+
+padding:25px;
+
+background:#030712;
+
+border-top:1px solid rgba(96,165,250,0.3);
+
+color:#94a3b8;
+
+}
+
+
+
+
+@media(max-width:768px){
+
+
+.name{
+
+font-size:40px;
+
+}
+
+
+.role{
+
+font-size:25px;
+
+}
+
+
+nav{
+
+flex-direction:column;
+
+}
+
+
+nav a{
+
+display:inline-block;
+
+margin-top:10px;
+
+}
+
+
+}
+
+/* =========================
+   MOBILE RESPONSIVE DESIGN
+========================= */
+
+
+@media (max-width:768px){
+
+
+/* Navigation */
+
+nav{
+
+    padding:18px 5%;
+    flex-direction:column;
+    gap:15px;
+
+}
+
+
+nav a{
+
+    margin:8px;
+    font-size:14px;
+
+}
+
+
+
+/* Hero Section */
+
+
+.hero{
+
+    height:auto;
+    min-height:100vh;
+    padding:120px 5% 60px;
+
+}
+
+
+
+.name{
+
+    font-size:38px;
+    letter-spacing:3px;
+    flex-wrap:wrap;
+
+}
+
+
+
+.role{
+
+    font-size:24px;
+    line-height:1.4;
+
+}
+
+
+
+.hero p{
+
+    font-size:15px;
+
+}
+
+
+
+/* Button */
+
+.btn{
+
+    padding:12px 30px;
+    font-size:14px;
+
+}
+
+
+
+/* Section */
+
+section{
+
+    padding:60px 5%;
+
+}
+
+
+
+.title{
+
+    font-size:32px;
+
+}
+
+
+
+/* Cards */
+
+
+.cards{
+
+    grid-template-columns:1fr;
+    gap:20px;
+
+}
+
+
+
+.card{
+
+    padding:22px;
+
+}
+
+
+
+.card h2{
+
+    font-size:21px;
+
+}
+
+
+
+.card p{
+
+    font-size:15px;
+
+}
+
+
+
+/* About */
+
+
+.card b{
+
+    font-size:15px;
+
+}
+
+
+
+/* Footer */
+
+
+footer p{
+
+    font-size:13px;
+
+}
+
+
+}
+</style>
+
+
+
+</body>
+
+</html>
